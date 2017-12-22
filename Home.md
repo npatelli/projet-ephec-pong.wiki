@@ -10,6 +10,12 @@ Le projet consiste en la recréation du jeu classique « Pong » avec quelques a
 -	Classement des meilleurs scores par mode de jeu
 -	Différentes balles, raquettes et thèmes à débloquer
 
+## Mode d'emploi : 
+- START : Lance une partie
+- THEME : change le thème parmis la liste des thèmes
+- EXIT : quitte le jeu
+- RESTART : relance une partie après une fin de partie
+
 ## Lien vers GitHub :
 
 https://github.com/npatelli/projet-ephec-pong
